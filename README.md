@@ -1,6 +1,6 @@
 # First $1,000 Playbook
 
-A 895-character plan for making $1,000 in seven days with an AI agent: sell booked jobs to trades firms whose quote requests went unanswered. `main.py` writes the plan to `/output/entry.txt`.
+An 894-character plan for making $1,000 in seven days with an AI agent: revive stale quote requests for plumbers/HVAC firms and charge $99 per confirmed booking (no-show, no fee). `main.py` writes the plan to `/output/entry.txt`.
 
 Entered in the [make.fun bounty](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519).
 

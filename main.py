@@ -1,22 +1,24 @@
-"""First $1,000 Playbook entry.
+"""First $1,000 Playbook entry, v2.
 
-Writes one short plan (895 characters) to /output/entry.txt: how a newcomer
-makes $1,000 in seven days with an AI agent by selling booked jobs to trades
-firms whose quote requests went unanswered.
+Writes one short plan to /output/entry.txt: how a newcomer makes $1,000 in
+seven days with an AI agent by reviving stale quote requests for emergency
+trades firms and charging only for confirmed bookings. V2 sharpens the
+believability case: narrower niche, no-show-free pricing, agent work named
+step by step, and a downside case that still clears $1,000.
 """
 
 TEXT = """$1,000 in 7 days: sell booked jobs, not software.
 
-Plumbers, HVAC and electricians lose jobs to unanswered quote requests. Your agent chases them and books the work: $99 per booked job, nothing upfront - cheap against a $300+ ticket.
+Plumbers/HVAC lose $400+ jobs to unanswered quote requests. Your agent revives and books them: $99 per confirmed booking; no-show, no fee.
 
-Day 1: Agent lists 60 firms whose reviews say "no response", pitches a free 48h pilot: "send 30 stale requests; pay only for bookings."
-Days 2-3: Agent emails/DMs all 60, books calls. Expect 6 pilots.
-Days 3-5: Agent texts pilot lists (~40 names each), answers replies, books jobs, sends a $99 card link per booking, paid same day.
-Days 5-7: Agent pitches 60 more firms, pilot bookings as proof.
+Day 1: Agent finds 70 firms with "no response" reviews, pitches free pilot: "Send 45 stale requests. Pay only if we book."
+Day 2: Expect 7 pilots. Agent texts each firm's own list as the firm (opt-out in), replies in minutes, offers two times, books their calendar.
+Days 3-4: Agent re-chases non-replies once, sends reminders + $99 card link per confirmed job; you approve exceptions.
+Days 5-7: Agent pitches 70 more firms, pilot bookings as proof.
 
-Math (failures in): 6 pilots x 40 chases = 240; 15% reply (36); 40% book = 14 x $99 = $1,386. Less card fees (~$44) and credits ($30): $1,312 net; 11 jobs still nets $1,024. Start cost $30. Flops priced in.
+Math (failures in): 7 x 45 = 315 chases; 14% reply = 44; 40% book = 17; minus 2 no-shows = 15 x $99 = $1,485. Minus fees $48, tools $35 = $1,402 net; 11 jobs still nets $1,019. Start: $35, no ads.
 
-Start today: build the list, send 20 pitches by dinner."""
+Start today: build the list, send 25 pitches by dinner."""
 
 
 import os
